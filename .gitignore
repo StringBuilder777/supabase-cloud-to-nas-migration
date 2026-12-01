@@ -1,0 +1,10 @@
+# Obsidian: share vault settings and plugins, ignore local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/.cache/
+.obsidian/graph.json
+.obsidian/hotkeys.json
+.obsidian/community-plugins.json
+.obsidian/plugins/*/data.json
+.trash/
