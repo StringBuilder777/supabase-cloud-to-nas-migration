@@ -1,6 +1,6 @@
 ## UGREEN NAsync DXP4800 Pro 4 bahías
 
-![[Pasted image 20261201112708.png]]
+![UGREEN NAS DXP4800 Pro](../img/Pasted%20image%2020261201112708.png)
 Tamaño: DXP4800 Pro,4-Bay 
 
 - **Capacidad masiva de almacenamiento de 144TB:** Almacena más de 47 millones de fotos o más de 92.000 películas. No vuelvas a preocuparte por el espacio de almacenamiento.
@@ -17,10 +17,10 @@ Tamaño: DXP4800 Pro,4-Bay 
 UGREEN NAS es compatible con una gama extremadamente amplia de unidades de almacenamiento, incluidas unidades SATA de 3,5"/2,5" y SSD M.2. Es compatible con las marcas de discos duros más populares y no existe ningún tipo de bloqueo por proveedor.
 
 ## Distribución de puertos
-![[Pasted image 20261201113218.png]]
+![Distribución de puertos](../img/Pasted%20image%2020261201113218.png)
 
 ## ¿Qué incluye la caja?
-![[Pasted image 20261201113258.png]]
+![Contenido de la caja](../img/Pasted%20image%2020261201113258.png)
 
 ## Especificaciones
 | **SKU**                                           | 95778                                                             |
